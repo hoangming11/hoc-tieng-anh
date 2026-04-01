@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mastering Sentence Transformation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .gradient-text {
+            background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .correct-bg { background-color: #f0fdf4; border-color: #bbf7d0; }
+        .wrong-bg { background-color: #fef2f2; border-color: #fecaca; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Header -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <i class="fas fa-pen-nib text-blue-600 text-2xl"></i>
+                <span class="text-xl font-bold tracking-tight">English<span class="text-blue-600">Rewrite</span></span>
+            </div>
+            <nav class="hidden md:flex space-x-8 font-medium">
+                <a href="#theory" class="hover:text-blue-600 transition">Lý thuyết</a>
+                <a href="#tips" class="hover:text-blue-600 transition">Mẹo làm bài</a>
+                <a href="#practice" class="hover:text-blue-600 transition">Luyện tập</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="py-12 bg-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-extrabold mb-4 leading-tight">
+                Chinh Phục Dạng Bài <span class="gradient-text">Viết Lại Câu</span>
+            </h1>
+            <p class="text-lg text-slate-600 mb-8">
+                Hướng dẫn chi tiết từ căn bản đến nâng cao dành cho học sinh ôn thi THPT và các chứng chỉ quốc tế.
+            </p>
+            <div class="flex justify-center space-x-4">
+                <a href="#practice" class="bg-blue-600 text-white px-6 py-3 rounded-full font-semibold hover:bg-blue-700 transition shadow-lg">Luyện tập ngay</a>
+                <a href="#theory" class="border border-slate-300 px-6 py-3 rounded-full font-semibold hover:bg-slate-50 transition">Xem lý thuyết</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="max-w-6xl mx-auto px-4 py-12">
+        
+        <!-- Theory Section -->
+        <section id="theory" class="mb-20">
+            <div class="flex items-center mb-8">
+                <div class="w-10 h-10 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mr-4">
+                    <i class="fas fa-book-open"></i>
+                </div>
+                <h2 class="text-2xl font-bold">Các cấu trúc phổ biến nhất</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- Passive Voice -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                    <h3 class="font-bold text-lg text-blue-600 mb-3">1. Câu bị động (Passive Voice)</h3>
+                    <p class="text-sm text-slate-600 mb-4 italic">Nguyên tắc: Đưa tân ngữ lên làm chủ ngữ, động từ chia theo "be + V3/ed".</p>
+                    <div class="bg-slate-50 p-3 rounded-lg border-l-4 border-blue-500">
+                        <p class="text-xs font-mono">Chủ động: S + V + O</p>
+                        <p class="text-xs font-mono text-blue-700 font-bold">Bị động: O + be + V3 + (by S)</p>
+                    </div>
+                </div>
+
+                <!-- Reported Speech -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                    <h3 class="font-bold text-lg text-purple-600 mb-3">2. Câu tường thuật (Reported Speech)</h3>
+                    <p class="text-sm text-slate-600 mb-4 italic">Nguyên tắc: Lùi một thì, đổi đại từ, đổi chỉ hướng không gian/thời gian.</p>
+                    <div class="bg-slate-50 p-3 rounded-lg border-l-4 border-purple-500">
+                        <p class="text-xs font-mono">Present Simple &rarr; Past Simple</p>
+                        <p class="text-xs font-mono text-purple-700 font-bold">Can/May &rarr; Could/Might</p>
+                    </div>
+                </div>
+
+                <!-- Conditionals -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                    <h3 class="font-bold text-lg text-green-600 mb-3">3. Câu điều kiện (If/Unless/Wish)</h3>
+                    <p class="text-sm text-slate-600 mb-4 italic">Nguyên tắc: Loại 1 (Có thể xảy ra), Loại 2 (Trái hiện tại), Loại 3 (Trái quá khứ).</p>
+                    <div class="bg-slate-50 p-3 rounded-lg border-l-4 border-green-500">
+                        <p class="text-xs font-mono">Unless = If ... not</p>
+                        <p class="text-xs font-mono text-green-700 font-bold">Wish (HT) = S + wish + S + V2/ed</p>
+                    </div>
+                </div>
+
+                <!-- Modals/Causatives -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                    <h3 class="font-bold text-lg text-orange-600 mb-3">4. Khác (Modals, Causatives, Comparison)</h3>
+                    <p class="text-sm text-slate-600 mb-4 italic">Cấu trúc Nhờ vả, Động từ khuyết thiếu hoặc So sánh.</p>
+                    <div class="bg-slate-50 p-3 rounded-lg border-l-4 border-orange-500">
+                        <p class="text-xs font-mono">Have someone do = Get someone to do</p>
+                        <p class="text-xs font-mono text-orange-700 font-bold">It is necessary = You must/need to</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Practice Section -->
+        <section id="practice" class="scroll-mt-20">
+            <div class="max-w-4xl mx-auto">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-8 gap-4">
+                    <div>
+                        <h2 class="text-3xl font-bold">Trung tâm Thực hành</h2>
+                        <p class="text-slate-600">Thực hiện 10 câu hỏi ngẫu nhiên để đánh giá năng lực.</p>
+                    </div>
+                    <div class="bg-white px-4 py-2 rounded-full border border-slate-200 shadow-sm flex items-center space-x-4">
+                        <span class="text-sm font-medium text-slate-500">Điểm số: <span id="score-display" class="text-blue-600 font-bold">0</span></span>
+                        <div class="h-4 w-px bg-slate-200"></div>
+                        <span id="streak-display" class="text-sm font-medium text-orange-500">Chuỗi: 0 🔥</span>
+                    </div>
+                </div>
+
+                <div id="quiz-container" class="bg-white p-6 md:p-10 rounded-3xl shadow-xl border border-slate-200 relative overflow-hidden">
+                    <div id="progress-bar" class="absolute top-0 left-0 h-1 bg-blue-500 transition-all duration-500" style="width: 0%"></div>
+                    
+                    <div id="question-area">
+                        <div class="flex justify-between items-center mb-6">
+                            <span id="current-category" class="px-3 py-1 bg-blue-50 text-blue-600 rounded-full text-xs font-bold uppercase tracking-wider">Passive Voice</span>
+                            <span id="q-counter" class="text-sm font-bold text-slate-400">Câu 1 / 10</span>
+                        </div>
+
+                        <div class="mb-8">
+                            <h4 class="text-xs font-bold text-slate-400 uppercase mb-2">Câu gốc:</h4>
+                            <p id="original-sentence" class="text-xl md:text-2xl font-semibold text-slate-800 italic leading-relaxed">
+                                "The chef is preparing a delicious meal."
+                            </p>
+                        </div>
+                        
+                        <div class="mb-8 p-6 bg-slate-50 rounded-2xl border border-dashed border-slate-300">
+                            <label class="block text-xs font-bold text-slate-400 uppercase mb-3">Phần viết lại của bạn:</label>
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span id="prompt-word" class="font-bold text-lg text-blue-600 whitespace-nowrap">A delicious meal</span>
+                                <input type="text" id="user-answer" autocomplete="off" placeholder="nhập tiếp tại đây..." 
+                                    class="flex-1 min-w-[200px] bg-transparent border-b-2 border-slate-300 outline-none focus:border-blue-500 py-1 text-lg transition-colors">
+                            </div>
+                        </div>
+
+                        <div id="feedback" class="hidden p-5 rounded-2xl mb-8 border animate-in fade-in slide-in-from-bottom-4 duration-300">
+                            <!-- Feedback content dynamically injected -->
+                        </div>
+
+                        <div class="flex space-x-3">
+                            <button id="check-btn" onclick="checkAnswer()" class="flex-1 bg-slate-900 text-white py-4 rounded-xl font-bold hover:bg-slate-800 transition transform active:scale-95">
+                                Kiểm tra đáp án
+                            </button>
+                            <button id="next-btn" onclick="nextQuestion()" class="hidden flex-1 bg-blue-600 text-white py-4 rounded-xl font-bold hover:bg-blue-700 transition animate-pulse">
+                                Tiếp tục <i class="fas fa-arrow-right ml-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white py-12 mt-20">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center space-x-2">
+                <i class="fas fa-pen-nib text-blue-400 text-2xl"></i>
+                <span class="text-xl font-bold">EnglishRewrite</span>
+            </div>
+            <p class="text-slate-400 text-sm italic">"Practice makes perfect."</p>
+            <div class="flex space-x-4">
+                <a href="#" class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center hover:bg-blue-600 transition"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center hover:bg-blue-600 transition"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const database = [
+            // Bị động
+            { cat: "Passive Voice", original: "They have postponed the meeting until next week.", prompt: "The meeting", answer: "has been postponed until next week", explain: "Hiện tại hoàn thành bị động: has/have + been + V3." },
+            { cat: "Passive Voice", original: "People say that he is a very rich man.", prompt: "It is said", answer: "that he is a very rich man", explain: "Cấu trúc bị động khách quan: It is said that + S + V." },
+            
+            // Tường thuật
+            { cat: "Reported Speech", original: "\"I will call you tomorrow,\" he said to me.", prompt: "He told me", answer: "he would call me the next day", explain: "Lùi thì (will -> would), đổi trạng từ (tomorrow -> the next day)." },
+            { cat: "Reported Speech", original: "\"Where are you going for your holiday?\" she asked me.", prompt: "She asked me where", answer: "i was going for my holiday", explain: "Câu hỏi có từ để hỏi: S + asked + O + Wh-word + S + V (lùi thì)." },
+            
+            // Điều kiện & Ước
+            { cat: "Conditionals", original: "If you don't study hard, you will fail the exam.", prompt: "Unless", answer: "you study hard, you will fail the exam", explain: "Unless = If ... not. Vì câu gốc có 'don't study', ta bỏ 'don't' khi dùng Unless." },
+            { cat: "Conditionals", original: "I don't have a car, so I can't drive to work.", prompt: "If I", answer: "had a car, i could drive to work", explain: "Câu điều kiện loại 2: Trái với thực tế ở hiện tại (V2/ed, could/would + V)." },
+            { cat: "Wish", original: "I'm sorry I didn't go to the party last night.", prompt: "I wish", answer: "i had gone to the party last night", explain: "Ước cho quá khứ (Wish + Quá khứ hoàn thành)." },
+            
+            // So sánh
+            { cat: "Comparison", original: "No one in the class is as tall as Peter.", prompt: "Peter is", answer: "the tallest student in the class", explain: "Chuyển từ so sánh bằng (phủ định) sang so sánh nhất." },
+            { cat: "Comparison", original: "This exercise is more difficult than that one.", prompt: "That exercise is not", answer: "as difficult as this one", explain: "So sánh hơn &rarr; So sánh bằng (phủ định)." },
+            
+            // Cấu trúc khác
+            { cat: "Modals", original: "It is possible that it will rain this afternoon.", prompt: "It", answer: "might rain this afternoon", explain: "It is possible &rarr; Might (diễn tả khả năng xảy ra)." },
+            { cat: "Modals", original: "I'm sure that she is at home now.", prompt: "She must", answer: "be at home now", explain: "Chắc chắn ở hiện tại dùng Must + V-inf." },
+            { cat: "Causative", original: "The mechanic is repairing my car.", prompt: "I am having", answer: "my car repaired by the mechanic", explain: "Cấu trúc nhờ vả bị động: Have something done (by someone)." },
+            { cat: "Reason/Concession", original: "Although he was tired, he finished his work.", prompt: "In spite of", answer: "being tired, he finished his work", explain: "In spite of + V-ing/Noun Phrase." },
+            { cat: "Structures", original: "He started playing piano five years ago.", prompt: "He has", answer: "played piano for five years", explain: "Quá khứ đơn (started + Ving + ago) &rarr; Hiện tại hoàn thành (has + V3 + for)." },
+            { cat: "Structures", original: "It's a waste of time trying to explain it to him.", prompt: "There is no point", answer: "in trying to explain it to him", explain: "It's a waste of time V-ing = There is no point in V-ing." }
+        ];
+
+        let quizData = [];
+        let currentIndex = 0;
+        let score = 0;
+        let streak = 0;
+
+        function initQuiz() {
+            // Lấy 10 câu ngẫu nhiên từ database
+            quizData = [...database].sort(() => 0.5 - Math.random()).slice(0, 10);
+            currentIndex = 0;
+            score = 0;
+            streak = 0;
+            updateScoreUI();
+            loadQuestion();
+        }
+
+        function updateScoreUI() {
+            document.getElementById('score-display').innerText = score;
+            document.getElementById('streak-display').innerText = `Chuỗi: ${streak} ${streak > 2 ? '🔥' : '✨'}`;
+        }
+
+        function loadQuestion() {
+            const q = quizData[currentIndex];
+            const progress = ((currentIndex) / quizData.length) * 100;
+            
+            document.getElementById('progress-bar').style.width = `${progress}%`;
+            document.getElementById('q-counter').innerText = `Câu ${currentIndex + 1} / ${quizData.length}`;
+            document.getElementById('current-category').innerText = q.cat;
+            document.getElementById('original-sentence').innerText = `"${q.original}"`;
+            document.getElementById('prompt-word').innerText = q.prompt;
+            document.getElementById('user-answer').value = "";
+            document.getElementById('user-answer').focus();
+            
+            document.getElementById('feedback').classList.add('hidden');
+            document.getElementById('check-btn').classList.remove('hidden');
+            document.getElementById('next-btn').classList.add('hidden');
+        }
+
+        function checkAnswer() {
+            const q = quizData[currentIndex];
+            const userRaw = document.getElementById('user-answer').value.trim();
+            
+            // Chuẩn hóa để so sánh
+            const userNormalized = userRaw.toLowerCase().replace(/[.?!]$/, "");
+            const correctNormalized = q.answer.toLowerCase().replace(/[.?!]$/, "");
+            
+            const feedback = document.getElementById('feedback');
+            feedback.classList.remove('hidden');
+            
+            const isCorrect = userNormalized === correctNormalized;
+
+            if (isCorrect) {
+                score += 10;
+                streak++;
+                feedback.className = "p-5 rounded-2xl mb-8 border correct-bg text-green-800";
+                feedback.innerHTML = `
+                    <div class="flex items-start">
+                        <div class="bg-green-500 text-white p-2 rounded-full mr-3"><i class="fas fa-check"></i></div>
+                        <div>
+                            <p class="font-bold text-lg">Chính xác!</p>
+                            <p class="text-sm opacity-90">${q.explain}</p>
+                        </div>
+                    </div>
+                `;
+            } else {
+                streak = 0;
+                feedback.className = "p-5 rounded-2xl mb-8 border wrong-bg text-red-800";
+                feedback.innerHTML = `
+                    <div class="flex items-start">
+                        <div class="bg-red-500 text-white p-2 rounded-full mr-3"><i class="fas fa-times"></i></div>
+                        <div>
+                            <p class="font-bold text-lg">Chưa chính xác</p>
+                            <p class="text-sm mt-1 mb-2">Đáp án đúng: <span class="font-bold">${q.prompt} ${q.answer}.</span></p>
+                            <hr class="border-red-200 my-2">
+                            <p class="text-xs font-medium uppercase text-red-600">Giải thích:</p>
+                            <p class="text-sm italic">${q.explain}</p>
+                        </div>
+                    </div>
+                `;
+            }
+
+            updateScoreUI();
+            document.getElementById('check-btn').classList.add('hidden');
+            document.getElementById('next-btn').classList.remove('hidden');
+        }
+
+        function nextQuestion() {
+            currentIndex++;
+            if (currentIndex < quizData.length) {
+                loadQuestion();
+            } else {
+                showFinalResult();
+            }
+        }
+
+        function showFinalResult() {
+            document.getElementById('progress-bar').style.width = `100%`;
+            const container = document.getElementById('quiz-container');
+            let rank = "Cố gắng hơn nhé!";
+            let icon = "fa-star";
+            
+            if(score >= 90) { rank = "Xuất sắc! Bạn là bậc thầy viết lại câu."; icon = "fa-crown text-yellow-500"; }
+            else if(score >= 70) { rank = "Rất tốt! Bạn nắm khá vững kiến thức."; icon = "fa-medal text-blue-500"; }
+            
+            container.innerHTML = `
+                <div class="text-center py-12 animate-in zoom-in duration-500">
+                    <i class="fas ${icon} text-7xl mb-6"></i>
+                    <h2 class="text-3xl font-extrabold mb-2">Hoàn thành bài kiểm tra!</h2>
+                    <p class="text-4xl font-black text-blue-600 mb-4">${score} / 100</p>
+                    <p class="text-slate-600 mb-8 max-w-sm mx-auto">${rank}</p>
+                    <button onclick="initQuiz()" class="bg-slate-900 text-white px-10 py-4 rounded-2xl font-bold hover:bg-slate-800 transition">
+                        Làm bài kiểm tra mới
+                    </button>
+                </div>
+            `;
+        }
+
+        // Khởi tạo bài tập khi trang load
+        window.onload = initQuiz;
+        
+        // Hỗ trợ nhấn Enter để kiểm tra
+        document.addEventListener('keypress', function (e) {
+            if (e.key === 'Enter') {
+                if (!document.getElementById('check-btn').classList.contains('hidden')) {
+                    checkAnswer();
+                } else if (!document.getElementById('next-btn').classList.contains('hidden')) {
+                    nextQuestion();
+                }
+            }
+        });
+    </script>
+</body>
+</html>
